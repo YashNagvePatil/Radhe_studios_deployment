@@ -2,6 +2,7 @@
 
 import React from 'react';
 import Image from 'next/image';
+import FaqLinks from '@/app/components/FaqLinks';
 
 const  page = () => {
   const services = [
@@ -10,11 +11,11 @@ const  page = () => {
       tag: "MARKET POSITIONING",
       title: "Why social presence dictates consumer trust",
       description:
-        "Social platforms are no longer optional marketing outlets—they are your brand's primary trust protocol. Modern buyers validate every purchase by checking social proof long before converting.",
+        "Customers increasingly check social media before they buy. A clear, active presence with real people talking about your brand helps them trust you before they enquire or visit.",
       points: [
-        "Establishes immediate market legitimacy and brand authority",
+        "Helps your brand look established and credible",
         "Direct feedback loops with your core target demographic",
-        "Higher organic conversion rates across all acquisition channels",
+        "Supports enquiries across your other channels",
         "Controls your brand's narrative in a crowded marketplace"
       ],
       image: "https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=1200&q=80",
@@ -24,14 +25,14 @@ const  page = () => {
     {
       id: "02",
       tag: "PERFORMANCE ADS & FUNNELS",
-      title: "Precision ad strategies engineered for measurable ROAS",
+      title: "Creator and ad campaigns planned around clear goals",
       description:
-        "Boosting posts wastes capital. We build targeted ad funnels across Meta, TikTok, and Google Ads structured to systematically turn cold traffic into active customers.",
+        "Random boosting rarely works well. We plan targeted campaigns across Meta and Google, often supported by creator content, to reach relevant audiences and encourage enquiries.",
       points: [
-        "Cold acquisition funnels targeting high-intent lookalikes",
-        "Dynamic retargeting sequences to recover abandoned intent",
+        "Audience targeting based on location, interests and intent",
+        "Retargeting to remind interested visitors about your offer",
         "Rigorous creative testing: hooks, angles, and offer framing",
-        "Real-time ROAS optimization and multi-touch attribution"
+        "Campaign reporting on reach, clicks and enquiries"
       ],
       image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80",
       imageAlt: "Performance advertising analytics and conversion funnel data",
@@ -42,12 +43,12 @@ const  page = () => {
       tag: "CREATIVE PRODUCTION",
       title: "Scroll-stopping ad creatives and short-form media",
       description:
-        "High-performing ad strategies rely entirely on strong creative. We produce short-form video, studio visuals, and authentic creator content designed to capture attention in under 2 seconds.",
+        "Strong creative decides whether people stop and watch. We produce short-form video, studio visuals, and authentic creator content designed to earn attention quickly and explain your offer clearly.",
       points: [
-        "Short-form video engineered for Reels, TikTok & Shorts",
+        "Short-form video for Instagram Reels and YouTube Shorts",
         "User-Generated Content (UGC) creator pipeline management",
         "Direct-response static graphics and dynamic ad variations",
-        "Platform-native hooks built for algorithmic reach"
+        "Clear opening hooks suited to each platform"
       ],
       image: "https://images.unsplash.com/photo-1542744094-3a3121699499?auto=format&fit=crop&w=1200&q=80",
       imageAlt: "Digital creative studio working on video production assets",
@@ -56,14 +57,14 @@ const  page = () => {
     {
       id: "04",
       tag: "BRAND SCALING",
-      title: "Predictable expansion from test budgets to market leadership",
+      title: "Steady expansion from test budgets, step by step",
       description:
-        "We avoid vanity metrics like raw likes or impressions. Campaigns focus strictly on pipeline expansion, lower customer acquisition costs (CAC), and sustainable growth.",
+        "We look beyond likes and impressions. Campaigns focus on enquiries, understanding customer acquisition costs, and growth your business can sustain.",
       points: [
         "Cross-platform budget allocation and real-time pacing",
-        "Systematic reduction of Customer Acquisition Cost (CAC)",
-        "Clear attribution modeling for complete visibility into ROI",
-        "Scaling frameworks: expanding top creatives without ad fatigue"
+        "Tracking customer acquisition cost (CAC) over time",
+        "Clear reporting so you can see where enquiries come from",
+        "Scaling step by step: expanding what works, refreshing the rest"
       ],
       image: "https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=1200&q=80",
       imageAlt: "Strategic growth overview and cross-channel campaign tracking",
@@ -72,6 +73,7 @@ const  page = () => {
   ];
 
   return (
+    <>
     <div className="relative min-h-screen bg-slate-950 text-slate-100 font-sans antialiased selection:bg-amber-500/20 selection:text-amber-300 overflow-hidden">
       
       {/* Brand Background Gradient Overlays */}
@@ -90,45 +92,45 @@ const  page = () => {
         <div className="max-w-3xl space-y-6">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/20 font-mono text-[11px] text-amber-300 tracking-wider uppercase">
             <span className="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse inline-block" />
-            <span>Radhe Studios // Social Media Growth</span>
+            <span>Radhe Talent // Influencer & Creator Marketing</span>
           </div>
 
           <h1 className="text-3xl sm:text-5xl font-serif font-light tracking-tight text-slate-100 leading-[1.15]">
             Turn social media into a <br />
             <span className="italic bg-gradient-to-r from-amber-200 via-amber-400 to-amber-200 bg-clip-text text-transparent font-normal">
-              predictable channel
+              trusted channel
             </span> for brand legacy.
           </h1>
 
           <p className="text-slate-400 text-base sm:text-lg font-light leading-relaxed max-w-2xl">
-            Combining ancient storytelling philosophy with data-backed ad funnels, scroll-stopping visual assets, and precision targeting engineered for scalable revenue.
+            Through Radhe Talent, our creator division, we connect brands with suitable local creators and support campaigns with planned content, clear briefs and honest reporting.
           </p>
 
           <div className="pt-2 flex flex-wrap gap-2.5 text-xs font-mono text-slate-400">
-            <span className="px-3 py-1.5 rounded-md bg-slate-900/80 border border-slate-800/80">META ADS</span>
-            <span className="px-3 py-1.5 rounded-md bg-slate-900/80 border border-slate-800/80">TIKTOK CREATIVE</span>
-            <span className="px-3 py-1.5 rounded-md bg-slate-900/80 border border-slate-800/80">UGC PIPELINE</span>
-            <span className="px-3 py-1.5 rounded-md bg-slate-900/80 border border-slate-800/80">ATTRIBUTION MODELING</span>
+            <span className="px-3 py-1.5 rounded-md bg-slate-900/80 border border-slate-800/80">CREATOR REELS</span>
+            <span className="px-3 py-1.5 rounded-md bg-slate-900/80 border border-slate-800/80">UGC CONTENT</span>
+            <span className="px-3 py-1.5 rounded-md bg-slate-900/80 border border-slate-800/80">STORIES & EVENTS</span>
+            <span className="px-3 py-1.5 rounded-md bg-slate-900/80 border border-slate-800/80">CAMPAIGN REPORTING</span>
           </div>
         </div>
 
         {/* Brand Metrics Strip */}
         <div className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-4 border-t border-slate-800/60 pt-8">
           <div>
-            <div className="font-mono text-2xl font-semibold text-slate-100">4.9B+</div>
-            <div className="text-xs text-slate-400 font-mono mt-0.5">Global Audience Reach</div>
+            <div className="font-mono text-2xl font-semibold text-slate-100">Local</div>
+            <div className="text-xs text-slate-400 font-mono mt-0.5">Jalna & Marathwada Creators</div>
           </div>
           <div>
-            <div className="font-mono text-2xl font-semibold text-amber-400">3.8x</div>
-            <div className="text-xs text-slate-400 font-mono mt-0.5">Average Client ROAS</div>
+            <div className="font-mono text-2xl font-semibold text-amber-400">Clear</div>
+            <div className="text-xs text-slate-400 font-mono mt-0.5">Briefs & Approvals</div>
           </div>
           <div>
-            <div className="font-mono text-2xl font-semibold text-slate-100">83%</div>
-            <div className="text-xs text-slate-400 font-mono mt-0.5">Brand Discovery Rate</div>
+            <div className="font-mono text-2xl font-semibold text-slate-100">UGC</div>
+            <div className="text-xs text-slate-400 font-mono mt-0.5">Reels, Stories & Reviews</div>
           </div>
           <div>
-            <div className="font-mono text-2xl font-semibold text-slate-100">&lt;2s</div>
-            <div className="text-xs text-slate-400 font-mono mt-0.5">Hook Attention Window</div>
+            <div className="font-mono text-2xl font-semibold text-slate-100">Report</div>
+            <div className="text-xs text-slate-400 font-mono mt-0.5">Campaign Summary Shared</div>
           </div>
         </div>
       </header>
@@ -224,7 +226,7 @@ const  page = () => {
           </h2>
           
           <p className="text-slate-400 text-sm max-w-md mx-auto font-light">
-            Book a consultation to review your current social ad setup and establish a high-converting roadmap.
+            Book a consultation to discuss your brand, your audience and the kind of creators who would suit your campaign.
           </p>
 
           <div className="pt-2">
@@ -236,6 +238,66 @@ const  page = () => {
       </footer>
 
     </div>
+      <FaqLinks
+        faqs={[
+        {
+                "q": "How much does it cost?",
+                "a": "Pricing depends on the scope of work, so we do not publish fixed packages. After a short discussion about your goals, we share a customised proposal. Call +91 8010608195 or write to info@radhestudios.com to start."
+        },
+        {
+                "q": "What is Radhe Talent?",
+                "a": "Radhe Talent is the creator and influencer division of Radhe Studios. It connects brands with creators for reels, stories, UGC, product reviews and event coverage, with clear briefs and approval steps."
+        },
+        {
+                "q": "How do you choose creators for a brand?",
+                "a": "We look at the creator's audience, location, content style and fit with your product, not just follower count. For local businesses, a trusted Jalna or Marathwada creator often works better than a distant large account."
+        },
+        {
+                "q": "Can you guarantee sales from a creator campaign?",
+                "a": "No. Creator campaigns build awareness and trust and can support enquiries, but sales depend on your offer, price and follow-up as well. We report reach and response honestly after each campaign."
+        }
+]}
+        links={[
+        {
+                "label": "Radhe Talent Creators",
+                "href": "/creators/radhe-talent/"
+        },
+        {
+                "label": "Social Media Marketing",
+                "href": "/services/social-media-marketing/"
+        },
+        {
+                "label": "Content Creation",
+                "href": "/services/content-creation/"
+        },
+        {
+                "label": "Business Marketing",
+                "href": "/services/business-marketing/"
+        },
+        {
+                "label": "Digital Marketing Agency in Jalna",
+                "href": "/digital-marketing-agency-jalna/"
+        },
+        {
+                "label": "Digital Marketing Agency in Chhatrapati Sambhajinagar",
+                "href": "/digital-marketing-agency-chhatrapati-sambhajinagar/"
+        },
+        {
+                "label": "Our Work",
+                "href": "/work/"
+        },
+        {
+                "label": "Instagram Reels for Local Business",
+                "href": "/blog/instagram-reels-for-local-business/"
+        },
+        {
+                "label": "Contact Us",
+                "href": "/contact/"
+        }
+]}
+        canonical="https://www.radhestudios.com/services/influencer-marketing/"
+      />
+    </>
   );
 }
 

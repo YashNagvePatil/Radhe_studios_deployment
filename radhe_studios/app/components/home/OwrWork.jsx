@@ -155,7 +155,7 @@ const WorkShowcase = () => {
               <span className="text-amber-400 font-semibold text-lg sm:text-xl">
                 {String(currentWorkIndex + 1).padStart(2, '0')}
               </span>
-              <span className="text-white/40"> / {String(works.length).padStart(2, '0')}</span>
+              <span className="text-white/65"> / {String(works.length).padStart(2, '0')}</span>
             </p>
           </div>
         </div>
@@ -200,7 +200,7 @@ const WorkShowcase = () => {
           {/* Meta Information */}
           <div className="video_meta flex items-center gap-6 sm:gap-8 pt-4 border-t border-white/10">
             <div>
-              <p className="text-xs uppercase tracking-widest text-white/50 font-inter mb-1">
+              <p className="text-xs uppercase tracking-widest text-white/70 font-inter mb-1">
                 Year
               </p>
               <p className="text-lg sm:text-xl font-semibold text-white">
@@ -208,7 +208,7 @@ const WorkShowcase = () => {
               </p>
             </div>
             <div>
-              <p className="text-xs uppercase tracking-widest text-white/50 font-inter mb-1">
+              <p className="text-xs uppercase tracking-widest text-white/70 font-inter mb-1">
                 Status
               </p>
               <p className="text-lg sm:text-xl font-semibold text-amber-400">

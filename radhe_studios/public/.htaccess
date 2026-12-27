@@ -18,6 +18,11 @@
   RewriteRule ^privacy/?$ /privacy-policy/ [R=301,L]
   RewriteRule ^terms-of-service/?$ /terms/ [R=301,L]
   RewriteRule ^cookie/?$ /cookie-policy/ [R=301,L]
+  RewriteRule ^terms-and-conditions/?$ /terms/ [R=301,L]
+  # Wrong slugs seen in stale live sitemap (2026-12-27) -> correct case pages
+  RewriteRule ^work/vastu-jyotish-sanjay/?$ /work/vastu-galaxy/ [R=301,L]
+  RewriteRule ^work/route-to-admission/?$ /work/route-pipe-works/ [R=301,L]
+  RewriteRule ^work/vandana-hospital/?$ /work/vandana-readymade/ [R=301,L]
 
   # Next.js RSC prefetch payloads: /contact/__next.contact.__PAGE__.txt -> /contact/__next.contact.txt style files on disk
   RewriteRule ^(.+)/__next\..*__PAGE__\.txt$ $1/__next._full.txt [L]
@@ -55,5 +60,9 @@
   </FilesMatch>
   <FilesMatch "(?i)\.(woff2?|ttf|otf)$">
     Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  # Never serve a stale sitemap/robots after deploy
+  <FilesMatch "^(sitemap\.xml|robots\.txt)$">
+    Header set Cache-Control "no-cache, must-revalidate"
   </FilesMatch>
 </IfModule>

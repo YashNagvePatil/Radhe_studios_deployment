@@ -2,6 +2,7 @@
 
 import React from 'react';
 import Image from 'next/image';
+import FaqLinks from '@/app/components/FaqLinks';
 
 const page = () => {
   const services = [
@@ -12,10 +13,10 @@ const page = () => {
       description:
         "A great product without marketing is like a masterpiece kept in a dark room. Marketing isn't just advertising—it is how your business communicates value, acquires customers, builds cash flow, and creates long-term enterprise value.",
       points: [
-        "Transforms passive products into high-demand solutions",
-        "Establishes predictable pipeline and reliable customer acquisition",
-        "Defends your market share against aggressive competitors",
-        "Turns one-time buyers into loyal brand advocates"
+        "Presents your products and services clearly to the right customers",
+        "Builds a clearer path from first enquiry to repeat customer",
+        "Helps you stay visible alongside competing businesses",
+        "Encourages one-time buyers to return and recommend you"
       ],
       image: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80",
       imageAlt: "Business strategy team analyzing growth metrics in a modern boardroom",
@@ -30,7 +31,7 @@ const page = () => {
       points: [
         "Messaging & Positioning Gaps: Aligning your story with buyer desires",
         "Funnel Bottlenecks: Identifying where potential leads drop off",
-        "Channel Misalignment: Focusing only on platforms that yield high ROI",
+        "Channel Misalignment: Focusing on platforms suited to your customers and budget",
         "Customer Acquisition Cost (CAC) vs. Lifetime Value (LTV) optimization"
       ],
       image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80",
@@ -42,7 +43,7 @@ const page = () => {
       tag: "STRATEGY & ARCHITECTURE",
       title: "Custom blueprints tailored to your market position",
       description:
-        "Generic tactics yield generic results. We design custom business growth blueprints that map out your exact messaging, channel strategy, competitive advantages, and conversion mechanics.",
+        "Generic tactics rarely fit a specific business. We design a custom growth plan that maps out your messaging, channels, strengths, and the steps that turn enquiries into customers.",
       points: [
         "Comprehensive brand positioning and value proposition design",
         "Multi-channel marketing roadmaps (Paid, Organic, Direct)",
@@ -58,11 +59,11 @@ const page = () => {
       tag: "FULL-SERVICE MANAGEMENT",
       title: "How we manage & execute your business marketing",
       description:
-        "Strategy is useless without relentless execution. Radhe Studios acts as your dedicated growth engine—handling campaigns, creative assets, digital channels, and continuous optimization so you can focus on leadership.",
+        "Strategy only works when it is executed consistently. Radhe Studios handles campaigns, creative assets, digital channels, and ongoing improvement so you can focus on running the business.",
       points: [
         "End-to-end management across web, ads, design, and content",
         "Weekly reporting and performance iteration cycles",
-        "Agile campaign adjustments based on live revenue feedback",
+        "Campaign adjustments based on enquiry and performance feedback",
         "Seamless integration with your internal sales or ops team"
       ],
       image: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=80",
@@ -72,6 +73,7 @@ const page = () => {
   ];
 
   return (
+    <>
     <div className="relative min-h-screen bg-slate-950 text-slate-100 font-sans antialiased selection:bg-amber-500/20 selection:text-amber-300 overflow-hidden">
       
       {/* Brand Background Gradient Overlays */}
@@ -80,7 +82,7 @@ const page = () => {
       <div className="absolute bottom-10 left-0 w-[500px] h-[500px] bg-amber-500/5 blur-3xl pointer-events-none rounded-full" />
 
       {/* Subtle Grid Overlay */}
-      <div className="absolute inset-0 bg-[linear-gradient(to_right,#1e293b15_1px,transparent_1px),linear-gradient(to_bottom,#1e293b15_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)] pointer-events-none" />
+      <div className="absolute inset-0 bg-[linear-gradient(to_right,#1e293b15_1px,transparent_1px),linear-gradient(to_bottom,#1e293b15_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_6Review_5Review_at_5Review_Review,#000_7Review,transparent_10Review)] pointer-events-none" />
 
       {/* Top Accent Line */}
       <div className="h-0.5 bg-gradient-to-r from-transparent via-amber-500/60 to-transparent w-full" />
@@ -101,7 +103,7 @@ const page = () => {
           </h1>
 
           <p className="text-slate-400 text-base sm:text-lg font-light leading-relaxed max-w-2xl">
-            We diagnose what is holding your business back, build a custom growth strategy, and execute full-funnel marketing that turns vision into measurable market influence.
+            We diagnose what is holding your business back, build a custom growth strategy, and execute marketing across social media, ads, branding and web, with clear reporting.
           </p>
 
           <div className="pt-2 flex flex-wrap gap-2.5 text-xs font-mono text-slate-400">
@@ -115,20 +117,20 @@ const page = () => {
         {/* Business Impact Metrics */}
         <div className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-4 border-t border-slate-800/60 pt-8">
           <div>
-            <div className="font-mono text-2xl font-semibold text-slate-100">100%</div>
-            <div className="text-xs text-slate-400 font-mono mt-0.5">Custom Diagnostic Audit</div>
+            <div className="font-mono text-2xl font-semibold text-slate-100">Audit</div>
+            <div className="text-xs text-slate-400 font-mono mt-0.5">Gap Audit First</div>
           </div>
           <div>
-            <div className="font-mono text-2xl font-semibold text-amber-400">360°</div>
-            <div className="text-xs text-slate-400 font-mono mt-0.5">Marketing Management</div>
+            <div className="font-mono text-2xl font-semibold text-amber-400">Plan</div>
+            <div className="text-xs text-slate-400 font-mono mt-0.5">Custom Growth Blueprint</div>
           </div>
           <div>
-            <div className="font-mono text-2xl font-semibold text-slate-100">2.5x</div>
-            <div className="text-xs text-slate-400 font-mono mt-0.5">Avg Pipeline Velocity</div>
+            <div className="font-mono text-2xl font-semibold text-slate-100">Execute</div>
+            <div className="text-xs text-slate-400 font-mono mt-0.5">Content, Ads & Web</div>
           </div>
           <div>
-            <div className="font-mono text-2xl font-semibold text-slate-100">0%</div>
-            <div className="text-xs text-slate-400 font-mono mt-0.5">Generic One-Size Tactics</div>
+            <div className="font-mono text-2xl font-semibold text-slate-100">Review</div>
+            <div className="text-xs text-slate-400 font-mono mt-0.5">Reporting & Iteration</div>
           </div>
         </div>
       </header>
@@ -234,6 +236,66 @@ const page = () => {
       </footer>
 
     </div>
+      <FaqLinks
+        faqs={[
+        {
+                "q": "How much does it cost?",
+                "a": "Pricing depends on the scope of work, so we do not publish fixed packages. After a short discussion about your goals, we share a customised proposal. Call +91 8010608195 or write to info@radhestudios.com to start."
+        },
+        {
+                "q": "What does business marketing support include?",
+                "a": "It depends on your audit findings, but typically combines social media content, Google presence, ads, branding and website improvements into one monthly plan with clear deliverables and reporting."
+        },
+        {
+                "q": "How soon will we see results?",
+                "a": "Some changes, like a complete Google profile and consistent posting, help within weeks. Enquiry growth usually builds over a few months. We report progress honestly and do not guarantee a fixed number of leads."
+        },
+        {
+                "q": "Do you work with small local businesses?",
+                "a": "Yes. We work with shops, clinics, coaching classes, jewellery, fashion, hotels and service businesses in Jalna, Chhatrapati Sambhajinagar and across Marathwada, with plans sized to the business."
+        }
+]}
+        links={[
+        {
+                "label": "Social Media Marketing",
+                "href": "/services/social-media-marketing/"
+        },
+        {
+                "label": "SEO Services",
+                "href": "/services/seo/"
+        },
+        {
+                "label": "Google Ads",
+                "href": "/services/google-ads/"
+        },
+        {
+                "label": "Branding",
+                "href": "/services/branding/"
+        },
+        {
+                "label": "Digital Marketing Agency in Jalna",
+                "href": "/digital-marketing-agency-jalna/"
+        },
+        {
+                "label": "Digital Marketing Agency in Chhatrapati Sambhajinagar",
+                "href": "/digital-marketing-agency-chhatrapati-sambhajinagar/"
+        },
+        {
+                "label": "Our Work",
+                "href": "/work/"
+        },
+        {
+                "label": "Google Business Profile Checklist",
+                "href": "/blog/google-business-profile-checklist/"
+        },
+        {
+                "label": "Contact Us",
+                "href": "/contact/"
+        }
+]}
+        canonical="https://www.radhestudios.com/services/business-marketing/"
+      />
+    </>
   );
 } 
   export default page

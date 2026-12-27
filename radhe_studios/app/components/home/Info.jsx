@@ -105,7 +105,7 @@ const Info = () => {
                     [{index + 1}]
                   </span>
                 </div>
-                <span className="text-xs sm:text-sm uppercase tracking-wider text-white/50 font-inter font-medium">
+                <span className="text-xs sm:text-sm uppercase tracking-wider text-white/70 font-inter font-medium">
                   {founder.role}
                 </span>
                 <p className="text-xs sm:text-sm md:text-base text-white/60 font-light leading-relaxed pt-2">
@@ -152,7 +152,7 @@ const Info = () => {
                 <h3 className="text-base sm:text-lg md:text-xl font-medium tracking-tight text-white font-rubik line-clamp-2">
                   {member.name}
                 </h3>
-                <p className="text-xs sm:text-sm uppercase tracking-wide text-white/50 font-inter line-clamp-2">
+                <p className="text-xs sm:text-sm uppercase tracking-wide text-white/70 font-inter line-clamp-2">
                   {member.role}
                 </p>
               </div>

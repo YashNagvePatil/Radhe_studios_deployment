@@ -2,6 +2,7 @@
 
 import React from 'react';
 import Image from 'next/image';
+import FaqLinks from '@/app/components/FaqLinks';
 
 const   page = () => {
   const services = [
@@ -10,12 +11,12 @@ const   page = () => {
       tag: "THE NEW ERA OF POLITICS",
       title: "Public Relations: The core engine of modern political power",
       description:
-        "Elections are no longer won by speeches alone—they are won by perception, framing, and continuous narrative control. Modern political PR defines who a leader is before the opponent can define them, building emotional resonance across every media touchpoint.",
+        "Speeches alone no longer reach every voter. Consistent, clear communication helps people understand a leader's work and positions, and builds familiarity across the media channels voters actually use every day.",
       points: [
-        "Proactive crisis control and narrative defense strategies",
-        "Strategic media placements across digital, press, and broadcast channels",
+        "Calm, prepared responses when difficult questions arise",
+        "Media communication across digital, press, and broadcast channels",
         "Leader persona building and authenticity positioning",
-        "Targeted messaging engineered for diverse voter demographics"
+        "Messaging planned for different voter groups and localities"
       ],
       image: "https://images.unsplash.com/photo-1540910419892-4a36d2c3266c?auto=format&fit=crop&w=1200&q=80",
       imageAlt: "Political leader speaking at a major media press conference and rally",
@@ -26,12 +27,12 @@ const   page = () => {
       tag: "RALLIES & CAMPAIGN ORCHESTRATION",
       title: "Transforming ground rallies into high-impact digital events",
       description:
-        "A rally is no longer just for the crowd in front of the stage—it's raw footage for millions of voters online. We capture high-energy moments live, turn ground enthusiasm into viral content, and ensure every event broadcasts maximum strength.",
+        "A rally is no longer only for the crowd in front of the stage. It is also content for voters who could not attend. We capture key moments on the ground and turn them into clear, shareable posts and reels for your social channels.",
       points: [
         "Multi-camera live streaming and real-time social broadcasting",
         "High-definition ground photography and drone aerial coverage",
-        "Rapid-turnaround speech highlights released within minutes of event end",
-        "Crowd sentiment amplification and on-ground voter engagement capture"
+        "Speech highlights edited promptly after events",
+        "On-ground voter interaction and public response capture"
       ],
       image: "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1200&q=80",
       imageAlt: "Massive political rally with flags and vibrant crowd energy",
@@ -46,7 +47,7 @@ const   page = () => {
       points: [
         "Trending short-form video formats designed for Instagram, YouTube & WhatsApp",
         "Behind-the-scenes candid clips that humanize political leaders",
-        "Aggressive issue-based short videos dissecting key campaign promises",
+        "Issue-based short videos explaining key campaign promises",
         "Localization of video content across regional languages and accents"
       ],
       image: "https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=1200&q=80",
@@ -58,12 +59,12 @@ const   page = () => {
       tag: "MEASUREMENT & SENTIMENT ANALYSIS",
       title: "Data-driven campaign metrics: Tracking perception in real time",
       description:
-        "We don't rely on guesswork. Using advanced digital tracking, sentiment monitoring, and campaign metrics, we measure public opinion shifts daily and pivot PR strategies to keep your campaign ahead of the news cycle.",
+        "We review how content is performing and what people are saying in response, then adjust messaging and formats based on that feedback instead of guessing.",
       points: [
-        "Real-time social media sentiment & voter reaction tracking",
-        "Campaign reach, shareability, and viral coeffecient analytics",
-        "Opponent narrative tracking and automated counter-PR response",
-        "Constituency-level message testing and optimization"
+        "Regular review of social media response and voter reactions",
+        "Campaign reach and shareability analytics",
+        "Tracking public discussion and planning timely responses",
+        "Constituency-level message review and refinement"
       ],
       image: "https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=1200&q=80",
       imageAlt: "Political analytics room tracking digital campaign metrics and voter sentiment",
@@ -72,6 +73,7 @@ const   page = () => {
   ];
 
   return (
+    <>
     <div className="relative min-h-screen bg-slate-950 text-slate-100 font-sans antialiased selection:bg-amber-500/20 selection:text-amber-300 overflow-hidden">
       
       {/* Brand Background Gradient Overlays */}
@@ -101,34 +103,34 @@ const   page = () => {
           </h1>
 
           <p className="text-slate-400 text-base sm:text-lg font-light leading-relaxed max-w-2xl">
-            From high-octane rally coverage to viral Reels and real-time sentiment PR—we equip candidates and parties with full-spectrum media strategy to dominate every screen and constituency.
+            From rally coverage to daily Reels and public communication, we help candidates and parties present their work clearly and consistently across social media in Jalna and Marathwada.
           </p>
 
           <div className="pt-2 flex flex-wrap gap-2.5 text-xs font-mono text-slate-400">
             <span className="px-3 py-1.5 rounded-md bg-slate-900/80 border border-slate-800/80">POLITICAL PR</span>
             <span className="px-3 py-1.5 rounded-md bg-slate-900/80 border border-slate-800/80">RALLY MEDIA</span>
-            <span className="px-3 py-1.5 rounded-md bg-slate-900/80 border border-slate-800/80">VIRAL REELS & VIDEOS</span>
-            <span className="px-3 py-1.5 rounded-md bg-slate-900/80 border border-slate-800/80">VOTER SENTIMENT METRICS</span>
+            <span className="px-3 py-1.5 rounded-md bg-slate-900/80 border border-slate-800/80">REELS & VIDEOS</span>
+            <span className="px-3 py-1.5 rounded-md bg-slate-900/80 border border-slate-800/80">PUBLIC RESPONSE REVIEW</span>
           </div>
         </div>
 
         {/* Campaign Metrics */}
         <div className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-4 border-t border-slate-800/60 pt-8">
           <div>
-            <div className="font-mono text-2xl font-semibold text-slate-100">24/7</div>
-            <div className="text-xs text-slate-400 font-mono mt-0.5">Media & PR Readiness</div>
+            <div className="font-mono text-2xl font-semibold text-slate-100">Daily</div>
+            <div className="text-xs text-slate-400 font-mono mt-0.5">Content & Reel Planning</div>
           </div>
           <div>
-            <div className="font-mono text-2xl font-semibold text-amber-400">10M+</div>
-            <div className="text-xs text-slate-400 font-mono mt-0.5">Short-Form Video Reach</div>
+            <div className="font-mono text-2xl font-semibold text-amber-400">Jalna</div>
+            <div className="text-xs text-slate-400 font-mono mt-0.5">Based in Jalna, Marathwada</div>
           </div>
           <div>
-            <div className="font-mono text-2xl font-semibold text-slate-100">&lt;15m</div>
-            <div className="text-xs text-slate-400 font-mono mt-0.5">Rally Clip Turnaround</div>
+            <div className="font-mono text-2xl font-semibold text-slate-100">Same-day</div>
+            <div className="text-xs text-slate-400 font-mono mt-0.5">Event Clip Turnaround</div>
           </div>
           <div>
-            <div className="font-mono text-2xl font-semibold text-slate-100">100%</div>
-            <div className="text-xs text-slate-400 font-mono mt-0.5">Data Sentiment Tracking</div>
+            <div className="font-mono text-2xl font-semibold text-slate-100">Regular</div>
+            <div className="text-xs text-slate-400 font-mono mt-0.5">Response & Feedback Reviews</div>
           </div>
         </div>
       </header>
@@ -214,7 +216,7 @@ const   page = () => {
           <div className="absolute inset-0 bg-amber-500/5 blur-2xl pointer-events-none" />
 
           <div className="inline-block font-mono text-xs text-amber-400 tracking-wider uppercase">
-            // PREPARE YOUR CAMPAIGN FOR VICTORY
+            // PREPARE YOUR CAMPAIGN COMMUNICATION
           </div>
           
           <h2 className="text-2xl sm:text-4xl font-serif font-light text-slate-100 tracking-tight max-w-xl mx-auto">
@@ -222,7 +224,7 @@ const   page = () => {
           </h2>
           
           <p className="text-slate-400 text-sm max-w-md mx-auto font-light">
-            Consult with Radhe Studios to design a custom media, video production, and sentiment PR strategy for your upcoming campaign or political office.
+            Talk to Radhe Studios about a custom media, video production, and public communication plan for your campaign or political office.
           </p>
 
           <div className="pt-2">
@@ -234,6 +236,62 @@ const   page = () => {
       </footer>
 
     </div>
+      <FaqLinks
+        faqs={[
+        {
+                "q": "How much does it cost?",
+                "a": "Pricing depends on the scope of work, so we do not publish fixed packages. After a short discussion about your goals, we share a customised proposal. Call +91 8010608195 or write to info@radhestudios.com to start."
+        },
+        {
+                "q": "What does political marketing support include?",
+                "a": "Daily content planning, visit and rally coverage, reels and short videos, Marathi captions, profile management and regular review of public response. The exact scope is agreed in a customised proposal based on your programme and constituency."
+        },
+        {
+                "q": "Can you write captions in Marathi?",
+                "a": "Yes. We regularly write Marathi captions for political visits and public programmes in Jalna, and we also work in Hindi and English where your audience needs it."
+        },
+        {
+                "q": "Can you guarantee election results or viral reach?",
+                "a": "No. Election outcomes and social media reach depend on many factors outside any agency's control. What we provide is consistent, well-produced communication that presents your work clearly to voters."
+        }
+]}
+        links={[
+        {
+                "label": "Content Creation",
+                "href": "/services/content-creation/"
+        },
+        {
+                "label": "Social Media Marketing",
+                "href": "/services/social-media-marketing/"
+        },
+        {
+                "label": "Influencer Marketing",
+                "href": "/services/influencer-marketing/"
+        },
+        {
+                "label": "Digital Marketing Agency in Jalna",
+                "href": "/digital-marketing-agency-jalna/"
+        },
+        {
+                "label": "Digital Marketing Agency in Chhatrapati Sambhajinagar",
+                "href": "/digital-marketing-agency-chhatrapati-sambhajinagar/"
+        },
+        {
+                "label": "Our Work",
+                "href": "/work/"
+        },
+        {
+                "label": "Political Reel Captions in Marathi",
+                "href": "/blog/political-reel-captions-marathi/"
+        },
+        {
+                "label": "Contact Us",
+                "href": "/contact/"
+        }
+]}
+        canonical="https://www.radhestudios.com/services/political-marketing/"
+      />
+    </>
   );
 }
 
