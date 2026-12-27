@@ -81,12 +81,12 @@ const CreatorsPage = () => {
               Radhe Talent &amp; Creators Network
             </span>
 
-            <h1 className="creators_header text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bebas uppercase tracking-wider leading-tight">
+            <h1 className="creators_header break-words [overflow-wrap:anywhere] text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bebas uppercase tracking-wider leading-tight">
               Join As A Creator
             </h1>
 
-            <p className="creators_subtitle max-w-3xl text-base sm:text-lg md:text-xl text-white/70 font-light leading-relaxed">
-              Unlock exclusive brand deals, UGC campaigns, product shoots, and high-impact partnerships. Register your creator profile with Radhe Studios today!
+            <p className="creators_subtitle break-words [overflow-wrap:anywhere] max-w-3xl text-base sm:text-lg md:text-xl text-white/70 font-light leading-relaxed">
+              Radhe Talent, the creator and influencer management division of Radhe Studios in Jalna, connects creators with brand collaborations, UGC campaigns, product shoots and event coverage across Chhatrapati Sambhajinagar (CSN), Marathwada and Maharashtra. Register your creator profile today — brands can write to collab@radhestudios.com and creators to creators@radhestudios.com.
             </p>
 
             {/* Centered Download Brochure Button */}
@@ -126,7 +126,7 @@ const CreatorsPage = () => {
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
                 </svg>
               </div>
-              <h3 className="text-lg sm:text-xl uppercase tracking-wider font-bebas text-white mb-2">Paid Collaborations</h3>
+              <h2 className="text-lg sm:text-xl uppercase tracking-wider font-bebas text-white mb-2">Paid Collaborations</h2>
               <p className="text-sm text-white/60 font-light leading-relaxed">Direct connection to premium brand campaigns, paid UGC content, and long-term brand deals.</p>
             </div>
 
@@ -136,7 +136,7 @@ const CreatorsPage = () => {
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
                 </svg>
               </div>
-              <h3 className="text-lg sm:text-xl uppercase tracking-wider font-bebas text-white mb-2">High-Production Shoots</h3>
+              <h2 className="text-lg sm:text-xl uppercase tracking-wider font-bebas text-white mb-2">High-Production Shoots</h2>
               <p className="text-sm text-white/60 font-light leading-relaxed">Access to studio product shoots, professional video production, and event coverage projects.</p>
             </div>
 
@@ -146,7 +146,7 @@ const CreatorsPage = () => {
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
                 </svg>
               </div>
-              <h3 className="text-lg sm:text-xl uppercase tracking-wider font-bebas text-white mb-2">Exclusive Network</h3>
+              <h2 className="text-lg sm:text-xl uppercase tracking-wider font-bebas text-white mb-2">Exclusive Network</h2>
               <p className="text-sm text-white/60 font-light leading-relaxed">Be featured in curated brand decks and portfolios pitched directly to top client accounts.</p>
             </div>
 
@@ -156,7 +156,7 @@ const CreatorsPage = () => {
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M13 10V3L4 14h7v7l9-11h-7z" />
                 </svg>
               </div>
-              <h3 className="text-lg sm:text-xl uppercase tracking-wider font-bebas text-white mb-2">Growth &amp; Strategy</h3>
+              <h2 className="text-lg sm:text-xl uppercase tracking-wider font-bebas text-white mb-2">Growth &amp; Strategy</h2>
               <p className="text-sm text-white/60 font-light leading-relaxed">Dedicated talent management support to elevate your creator profile and reach.</p>
             </div>
           </div>
@@ -180,6 +180,95 @@ const CreatorsPage = () => {
           </div>
         </div>
 
+
+        {/* Google SEO content: categories, process, FAQs, links */}
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-8 lg:px-12 pb-16 sm:pb-20 md:pb-24">
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{
+              __html: JSON.stringify([{
+                '@context': 'https://schema.org',
+                '@type': 'ProfessionalService',
+                name: 'Radhe Talent by Radhe Studios',
+                description: 'Influencer marketing and creator management agency in Jalna serving CSN, Marathwada and Maharashtra: UGC creators, brand collaborations, reels and event coverage.',
+                url: 'https://www.radhestudios.com/creators/',
+                email: 'collab@radhestudios.com',
+                telephone: '+91 8010608195',
+                sameAs: ['https://www.instagram.com/radhetalent/', 'https://www.instagram.com/radhe_studios/'],
+                parentOrganization: { '@type': 'Organization', name: 'Radhe Studios', url: 'https://www.radhestudios.com/' },
+                address: { '@type': 'PostalAddress', streetAddress: "Shop No. 1, Shakun Plaza, near Domino's", addressLocality: 'Jalna', postalCode: '431203', addressRegion: 'Maharashtra', addressCountry: 'IN' },
+                areaServed: ['Jalna', 'Chhatrapati Sambhajinagar', 'Marathwada', 'Maharashtra'].map((name) => ({ '@type': 'Place', name })),
+              }, {
+                '@context': 'https://schema.org',
+                '@type': 'FAQPage',
+                url: 'https://www.radhestudios.com/creators/',
+                mainEntity: [
+                  ['Do you provide influencer marketing in Jalna and CSN?', 'Yes. Radhe Talent is based in Jalna and manages creator campaigns for brands in Jalna, Chhatrapati Sambhajinagar (CSN), Marathwada and across Maharashtra.'],
+                  ['What types of creators are in the Radhe Talent network?', 'Fashion, beauty, food, fitness, travel, tech and gaming, UGC and entertainment creators, including a 50+ creator network as listed in our brochure.'],
+                  ['How can a brand start a collaboration?', 'Email collab@radhestudios.com or call +91 8010608195 with your product, audience, city and goal. Pricing is customised per campaign and shared in a written proposal.'],
+                  ['How do creators join Radhe Talent?', 'Use the onboarding form on this page or email creators@radhestudios.com with your Instagram profile, niche, city and audience details.'],
+                ].map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+              }]),
+            }}
+          />
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bebas uppercase tracking-wider leading-tight break-words [overflow-wrap:anywhere]">
+            Influencer Marketing Agency in Jalna for Brands and Creators
+          </h2>
+          <p className="mt-4 max-w-3xl text-base sm:text-lg text-white/70 font-light leading-relaxed break-words [overflow-wrap:anywhere]">
+            Radhe Talent manages a 50+ creator network (as listed in our brochure) across fashion, beauty, food, fitness, travel, tech and gaming, UGC and entertainment. Brands in Jalna, Chhatrapati Sambhajinagar and across Maharashtra get creator shortlists matched by niche and audience, written briefs and deliverables, approval coordination and simple reporting. Creators get clear briefs agreed before any content is made. Follow <a className="text-amber-300 underline" href="https://www.instagram.com/radhetalent/" target="_blank" rel="noopener noreferrer">@radhetalent</a> and <a className="text-amber-300 underline" href="https://www.instagram.com/radhe_studios/" target="_blank" rel="noopener noreferrer">@radhe_studios</a> on Instagram, or call +91 8010608195 / +91 8669214333.
+          </p>
+          <div className="mt-8 grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div className="min-w-0 overflow-hidden rounded-2xl border border-white/10 bg-white/[0.04] p-5 sm:p-8 hover:border-amber-400/50 transition-all duration-300">
+              <h2 className="text-xl sm:text-2xl font-medium text-amber-300">For Brands: How It Works</h2>
+              <ul className="mt-4 space-y-2 text-sm sm:text-base text-white/70 font-light leading-relaxed">
+                <li>Share your product, audience, city and campaign goal at collab@radhestudios.com.</li>
+                <li>Receive creator options matched by niche, audience fit and content style.</li>
+                <li>Agree deliverables, timelines and usage in writing before work starts.</li>
+                <li>We coordinate drafts, approvals, publishing and a simple published-content report.</li>
+              </ul>
+            </div>
+            <div className="min-w-0 overflow-hidden rounded-2xl border border-white/10 bg-white/[0.04] p-5 sm:p-8 hover:border-amber-400/50 transition-all duration-300">
+              <h2 className="text-xl sm:text-2xl font-medium text-amber-300">For Creators: How to Join</h2>
+              <ul className="mt-4 space-y-2 text-sm sm:text-base text-white/70 font-light leading-relaxed">
+                <li>Fill the creator onboarding form above with your profile, niche and city.</li>
+                <li>Our team reviews fit within 24 to 48 hours.</li>
+                <li>When a brand brief matches, you receive clear deliverables before creating.</li>
+                <li>Questions: creators@radhestudios.com or +91 8669214333.</li>
+              </ul>
+            </div>
+          </div>
+          <h2 className="mt-12 text-2xl sm:text-3xl font-light tracking-tight">Frequently Asked Questions</h2>
+          <div className="mt-6 space-y-3 max-w-4xl">
+            {[
+              ['Do you provide influencer marketing in Jalna and CSN?', 'Yes. Radhe Talent is based in Jalna and manages creator campaigns for brands in Jalna, Chhatrapati Sambhajinagar (CSN), Marathwada and across Maharashtra.'],
+              ['What types of creators are in the Radhe Talent network?', 'Fashion, beauty, food, fitness, travel, tech and gaming, UGC and entertainment creators, including a 50+ creator network as listed in our brochure.'],
+              ['How can a brand start a collaboration?', 'Email collab@radhestudios.com or call +91 8010608195 with your product, audience, city and goal. Pricing is customised per campaign and shared in a written proposal.'],
+              ['How do creators join Radhe Talent?', 'Use the onboarding form on this page or email creators@radhestudios.com with your Instagram profile, niche, city and audience details.'],
+            ].map(([q, a]) => (
+              <details key={q} className="group min-w-0 overflow-hidden rounded-2xl border border-white/10 bg-white/[0.04] p-5 sm:p-6 hover:border-amber-400/50 transition-all duration-300">
+                <summary className="cursor-pointer list-none text-base sm:text-lg font-medium text-white min-h-[44px] flex items-center justify-between gap-4">{q}<span aria-hidden="true" className="text-amber-400 text-xl leading-none">+</span></summary>
+                <p className="mt-3 text-sm sm:text-base text-white/70 font-light leading-relaxed break-words [overflow-wrap:anywhere]">{a}</p>
+              </details>
+            ))}
+          </div>
+          <nav aria-label="Related pages" className="mt-12">
+            <h2 className="text-lg font-medium text-white/85 mb-4">Explore More</h2>
+            <div className="flex flex-wrap gap-3">
+              {[
+                ['Radhe Talent Profile', '/creators/radhe-talent/'],
+                ['Influencer Marketing Service', '/services/influencer-marketing/'],
+                ['Our Work', '/work/'],
+                ['Digital Marketing Agency Jalna', '/digital-marketing-agency-jalna/'],
+                ['Digital Marketing Agency CSN', '/digital-marketing-agency-chhatrapati-sambhajinagar/'],
+                ['Instagram Reels for Local Business', '/blog/instagram-reels-for-local-business/'],
+                ['Contact Us', '/contact/'],
+              ].map(([label, href]) => (
+                <a key={href} href={href} className="inline-flex max-w-full items-center min-h-[44px] rounded-full border border-amber-400/50 px-5 py-2 text-sm text-amber-300 hover:bg-amber-400 hover:text-black transition-all duration-300 break-words [overflow-wrap:anywhere]">{label}</a>
+              ))}
+            </div>
+          </nav>
+        </div>
+
         {/* Footer CTA Section */}
         <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-8 lg:px-12 py-16 sm:py-20 md:py-24 border-t border-white/10">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-12 md:gap-16 items-center">
@@ -188,7 +277,7 @@ const CreatorsPage = () => {
                 Have Questions Before Joining?
               </h2>
               <p className="text-base sm:text-lg text-white/70 font-light leading-relaxed">
-                Reach out to our creator management team directly or email us at hello@radhe-studios.com.
+                Reach out to our creator management team directly or email us at creators@radhestudios.com.
               </p>
             </div>
 

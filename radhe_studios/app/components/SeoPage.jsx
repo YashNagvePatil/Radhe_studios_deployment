@@ -27,6 +27,8 @@ export default function SeoPage({
   faqs = [],
   links = [],
   externalLinks = [],
+  cardLinks = [],
+  cardLinksTitle = 'Explore',
   schema,
   canonical,
   ctaTitle,
@@ -131,6 +133,31 @@ export default function SeoPage({
                     </span>
                   )}
                 </a>
+              ))}
+            </div>
+          </nav>
+        )}
+
+        {cardLinks.length > 0 && (
+          <nav aria-label={cardLinksTitle} className="mt-10">
+            <h2 className="text-lg font-medium text-white/85 mb-4">{cardLinksTitle}</h2>
+            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {cardLinks.map((l) => (
+                <Link
+                  key={l.href}
+                  href={l.href}
+                  aria-label={l.label}
+                  className="group flex min-h-[44px] min-w-0 overflow-hidden flex-col justify-center rounded-2xl border border-white/10 bg-white/[0.04] p-4 sm:p-5 hover:border-amber-400/50 hover:bg-amber-400 hover:-translate-y-1 transition-all duration-300"
+                >
+                  <span className="text-sm sm:text-base font-semibold text-amber-300 group-hover:text-black transition-colors break-words [overflow-wrap:anywhere]">
+                    {l.label} <span aria-hidden="true">→</span>
+                  </span>
+                  {l.description && (
+                    <span className="mt-1 text-sm text-white/65 font-light leading-relaxed group-hover:text-black/75 transition-colors break-words [overflow-wrap:anywhere]">
+                      {l.description}
+                    </span>
+                  )}
+                </Link>
               ))}
             </div>
           </nav>

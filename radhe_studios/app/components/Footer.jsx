@@ -17,6 +17,7 @@ const Footer = () => {
     { label: 'Home', href: '/' },
     { label: 'About Us', href: '/about-us/' },
     { label: 'Work', href: '/work/' },
+    { label: 'Industries We Serve', href: '/industries/' },
     { label: 'Services', href: '/services/business-marketing/', ariaLabel: 'Services - Business Marketing' },
     { label: 'Contact Us', href: '/contact/' }
   ];

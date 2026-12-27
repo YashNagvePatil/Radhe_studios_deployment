@@ -195,6 +195,7 @@ export default function Page() {
             "label": "Our Work",
             "href": "/work/"
       },
+      { label: "Industries We Serve", href: "/industries/" },
       {
             "label": "Contact Us",
             "href": "/contact/"

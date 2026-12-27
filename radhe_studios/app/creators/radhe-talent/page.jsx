@@ -3,9 +3,9 @@ import SeoPage from '@/app/components/SeoPage'
 const canonical = 'https://www.radhestudios.com/creators/radhe-talent/'
 
 export const metadata = {
-  title: 'Radhe Talent — Creator & Influencer Management by Radhe Studios',
+  title: 'Radhe Talent — Influencer Marketing & Creator Management in Jalna',
   description:
-    'Radhe Talent is the creator and influencer management division of Radhe Studios (@radhetalent): influencer campaigns, UGC, reels, product integration and event coverage for brands and creators. Brands: collab@radhestudios.com · Creators: creators@radhestudios.com.',
+    'Radhe Talent by Radhe Studios is an influencer marketing and creator management agency in Jalna serving CSN, Marathwada and Maharashtra: UGC creators, brand collaborations, reels, product integration and event coverage. Brands: collab@radhestudios.com · Creators: creators@radhestudios.com.',
   alternates: { canonical },
   openGraph: {
     title: 'Radhe Talent — Creator & Influencer Management',
@@ -25,8 +25,8 @@ export default function Page() {
   return (
     <SeoPage
       eyebrow="Radhe Talent"
-      title="Radhe Talent — Creator & Influencer Management"
-      intro="Radhe Talent is the creator and influencer management division of Radhe Studios, connecting brands with creators for influencer campaigns, UGC, reels and stories, product integration and reviews, and event coverage. Follow @radhetalent on Instagram. Brands can write to collab@radhestudios.com and creators to creators@radhestudios.com, or call +91 8010608195 / +91 8669214333."
+      title="Radhe Talent — Influencer Marketing & Creator Management in Jalna"
+      intro="Radhe Talent is the creator and influencer management division of Radhe Studios, based in Jalna and serving Chhatrapati Sambhajinagar (CSN), Marathwada and Maharashtra. We connect brands with UGC creators and influencers for campaigns, reels and stories, product integration and reviews, and event coverage. Follow @radhetalent and @radhe_studios on Instagram. Brands: collab@radhestudios.com · Creators: creators@radhestudios.com · Call +91 8010608195 / +91 8669214333."
       breadcrumbs={[
         { label: 'Home', href: '/' },
         { label: 'Creators', href: '/creators/' },
@@ -34,9 +34,14 @@ export default function Page() {
       ]}
       stats={[
         { value: '@radhetalent', label: 'Radhe Talent on Instagram' },
+        { value: '50+ Creators', label: 'Creator network as listed in the Radhe Talent brochure' },
         { value: '8 Niches', label: 'Fashion, beauty, food, fitness, travel, tech/gaming, UGC and entertainment' },
         { value: 'For Brands', label: 'collab@radhestudios.com' },
         { value: 'For Creators', label: 'creators@radhestudios.com' },
+      ]}
+      externalLinks={[
+        { label: 'Instagram — @radhetalent', href: 'https://www.instagram.com/radhetalent/', description: 'Radhe Talent creator and influencer profile' },
+        { label: 'Instagram — @radhe_studios', href: 'https://www.instagram.com/radhe_studios/', description: 'Radhe Studios branding and marketing agency, Jalna' },
       ]}
       sections={[
         {
@@ -85,6 +90,19 @@ export default function Page() {
             'Contact: creators@radhestudios.com · +91 8010608195 · +91 8669214333',
           ],
         },
+        {
+          heading: 'Influencer Marketing in Jalna, CSN and Maharashtra',
+          paragraphs: [
+            'Radhe Talent is based at the Radhe Studios office in Jalna and manages creator campaigns for brands in Jalna, Chhatrapati Sambhajinagar (CSN), Beed, Parbhani, Nanded, Latur, Nashik, Pune, Mumbai and across Maharashtra. Local creators understand Marathi audiences, festive seasons and city-level buying behaviour, which matters for store openings, jewellery and fashion launches, restaurants, coaching institutes and local brands. We do not claim offices in other cities; campaigns are managed from Jalna with creators matched to your target city.',
+          ],
+          bullets: [
+            'Step 1: Brand brief — product, audience, city, goal and timeline',
+            'Step 2: Creator shortlist by niche, audience fit and content style',
+            'Step 3: Written deliverables, usage and timelines agreed upfront',
+            'Step 4: Content creation, brand approval and publishing coordination',
+            'Step 5: Simple report of published reels, stories and UGC',
+          ],
+        },
       ]}
       faqs={[
         {
@@ -103,12 +121,19 @@ export default function Page() {
           q: 'Which categories of creators do you work with?',
           a: 'Fashion, beauty, food, fitness, travel, tech and gaming, UGC and entertainment. If your category is different, ask us — the network is growing and we will tell you honestly whether we have the right fit.',
         },
+        {
+          q: 'Do you manage influencer campaigns outside Jalna?',
+          a: 'Yes. Campaigns are managed from Jalna for brands in Chhatrapati Sambhajinagar (CSN), Marathwada, Pune, Mumbai and across Maharashtra, with creators matched to the target city and audience.',
+        },
       ]}
       links={[
         { label: 'Influencer Marketing Service', href: '/services/influencer-marketing/' },
         { label: 'Join as a Creator', href: '/creators/' },
         { label: 'Content Creation', href: '/services/content-creation/' },
         { label: 'Our Work', href: '/work/' },
+        { label: 'Digital Marketing Agency Jalna', href: '/digital-marketing-agency-jalna/' },
+        { label: 'Digital Marketing Agency CSN', href: '/digital-marketing-agency-chhatrapati-sambhajinagar/' },
+        { label: 'Instagram Reels for Local Business', href: '/blog/instagram-reels-for-local-business/' },
         { label: 'Contact Us', href: '/contact/' },
       ]}
       schema={{
@@ -120,7 +145,9 @@ export default function Page() {
         parentOrganization: { '@type': 'Organization', name: 'Radhe Studios', url: 'https://www.radhestudios.com/' },
         email: 'collab@radhestudios.com',
         telephone: '+91 8010608195',
-        sameAs: ['https://www.instagram.com/radhetalent/'],
+        sameAs: ['https://www.instagram.com/radhetalent/', 'https://www.instagram.com/radhe_studios/'],
+        areaServed: ['Jalna', 'Chhatrapati Sambhajinagar', 'Marathwada', 'Maharashtra'].map((name) => ({ '@type': 'Place', name })),
+        makesOffer: { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Influencer marketing and creator management', serviceType: 'Influencer Marketing' } },
         address: {
           '@type': 'PostalAddress',
           streetAddress: "Shop No. 1, Shakun Plaza, near Domino's",

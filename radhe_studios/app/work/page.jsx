@@ -107,7 +107,8 @@ export default function Page() {
         { label: 'Website Development', href: '/services/website-development/' },
         { label: 'Social Media Marketing', href: '/services/social-media-marketing/' },
         { label: 'All Services', href: '/services/' },
-        { label: 'Contact Us', href: '/contact/' },
+        { label: "Industries We Serve", href: "/industries/" },
+      { label: 'Contact Us', href: '/contact/' },
       ]}
       schema={{
         '@context': 'https://schema.org',
