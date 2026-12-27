@@ -1,27 +1,12 @@
 'use client'
-
 import React, { useState } from 'react'
 import dynamic from 'next/dynamic'
-import HeroSection from "@/pages/HeroSection"
-import Info from "@/pages/Info"
-import ClientShowcase from "@/pages/Clients"
-import WorkCatalog from "@/pages/OwrWork"
-
-// Load the Loader only on client side — no SSR at all = no hydration mismatch
-const Loader = dynamic(() => import('../components/Loader'), { ssr: false })
-
+import HeroSection from "./home/HeroSection"
+import Info from "./home/Info"
+import ClientShowcase from "./home/Clients"
+import WorkCatalog from "./home/OwrWork"
+const Loader = dynamic(() => import('./Loader'), { ssr: false })
 export default function HomeContent() {
-  const [isLoaded, setIsLoaded] = useState(false)
-
-  return (
-    <>
-      <Loader onLoadingComplete={() => setIsLoaded(true)} />
-      <div style={{ opacity: isLoaded ? 1 : 0, transition: 'opacity 0.5s ease-in' }}>
-        <HeroSection />
-        <Info />
-        <ClientShowcase />
-        <WorkCatalog />
-      </div>
-    </>
-  )
+  const [, setIsLoaded] = useState(false)
+  return (<><Loader onLoadingComplete={() => setIsLoaded(true)} /><HeroSection /><Info /><ClientShowcase /><WorkCatalog /></>)
 }

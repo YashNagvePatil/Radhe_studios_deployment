@@ -4,5 +4,3 @@ export const config = {
   EMAIL_PUBLICE_KEY: process.env.NEXT_PUBLIC_EMAIL_PUBLICE_KEY,
   IMGBB_API_KEY: process.env.NEXT_PUBLIC_IMGBB_API_KEY,
 }
-
-

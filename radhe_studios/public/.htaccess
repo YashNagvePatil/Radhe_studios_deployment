@@ -1,19 +1,34 @@
+# Radhe Studios — source-kept Hostinger rules (ported from live fixes 2026-12-27)
+# postbuild.js copies this file to out/.htaccess. Test on staging before deploy approval.
 <IfModule mod_rewrite.c>
   RewriteEngine On
   RewriteBase /
 
-  # Do not rewrite _next static directory (CSS, JS, fonts)
-  RewriteRule ^_next/ - [L]
+  # Canonical HTTPS + www
+  RewriteCond %{HTTPS} off [OR]
+  RewriteCond %{HTTP_HOST} ^radhestudios\.com$ [NC]
+  RewriteRule ^(.*)$ https://www.radhestudios.com/$1 [R=301,L]
 
-  # Do not rewrite existing files or directories
+  # Old route renames
+  RewriteRule ^about_us/?$ /about-us/ [R=301,L]
+  RewriteRule ^carrier/?$ /career/ [R=301,L]
+  RewriteRule ^services/buisness/?$ /services/business-marketing/ [R=301,L]
+  RewriteRule ^services/political/?$ /services/political-marketing/ [R=301,L]
+  RewriteRule ^services/social_media/?$ /services/influencer-marketing/ [R=301,L]
+  RewriteRule ^privacy/?$ /privacy-policy/ [R=301,L]
+  RewriteRule ^terms-of-service/?$ /terms/ [R=301,L]
+  RewriteRule ^cookie/?$ /cookie-policy/ [R=301,L]
+
+  # Next.js RSC prefetch payloads: /contact/__next.contact.__PAGE__.txt -> /contact/__next.contact.txt style files on disk
+  RewriteRule ^(.+)/__next\..*__PAGE__\.txt$ $1/__next._full.txt [L]
+  RewriteRule ^__next\..*__PAGE__\.txt$ __next._full.txt [L]
+
+  RewriteRule ^_next/ - [L]
   RewriteCond %{REQUEST_FILENAME} -f [OR]
   RewriteCond %{REQUEST_FILENAME} -d
   RewriteRule ^ - [L]
-
-  # Clean URLs for Next.js static HTML pages
   RewriteCond %{REQUEST_FILENAME}.html -f
   RewriteRule ^(.*)$ $1.html [L]
-
   RewriteCond %{REQUEST_FILENAME}/index.html -f
   RewriteRule ^(.*)$ $1/index.html [L]
 </IfModule>
@@ -23,4 +38,22 @@
   AddType application/javascript .js
   AddType image/webp .webp
   AddType font/woff2 .woff2
+  AddType text/vtt .vtt
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Cross-Origin-Opener-Policy "same-origin-allow-popups"
+  <FilesMatch "(?i)\.(mp4|webm|mov)$">
+    Header set Cache-Control "public, max-age=31536000"
+  </FilesMatch>
+  <FilesMatch "(?i)\.(webp|png|jpe?g|gif|svg|ico|avif|css|js)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+  <FilesMatch "(?i)\.(woff2?|ttf|otf)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
 </IfModule>

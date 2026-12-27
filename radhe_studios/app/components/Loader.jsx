@@ -123,7 +123,7 @@ const Loader = ({ onLoadingComplete }) => {
             <div className="flex items-center gap-3">
               <span
                 className="text-xs font-mono tracking-[0.3em] uppercase"
-                style={{ color: 'rgba(245,158,11,0.6)' }}
+                style={{ color: 'rgba(245,158,11,0.9)' }}
               >
                 Loading
               </span>
@@ -172,7 +172,7 @@ const Loader = ({ onLoadingComplete }) => {
       >
         <p
           className="text-[10px] sm:text-xs tracking-[0.4em] uppercase font-light"
-          style={{ color: 'rgba(255,255,255,0.25)' }}
+          style={{ color: 'rgba(255,255,255,0.8)' }}
         >
           Crafting Visual Stories
         </p>

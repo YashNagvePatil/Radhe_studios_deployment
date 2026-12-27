@@ -14,27 +14,27 @@ const Footer = () => {
 
   // Navigation links
   const navigationLinks = [
-    { label: 'Home', href: '#' },
-    { label: 'About', href: '#' },
-    { label: 'Work', href: '#' },
-    { label: 'Services', href: '#' },
-    { label: 'Contact', href: '#' }
+    { label: 'Home', href: '/' },
+    { label: 'About Us', href: '/about-us/' },
+    { label: 'Work', href: '/work/' },
+    { label: 'Services', href: '/services/business-marketing/', ariaLabel: 'Services - Business Marketing' },
+    { label: 'Contact Us', href: '/contact/' }
   ];
 
   // Services
   const services = [
-    { label: 'Political Marketing', href: '/services/political' },
-    { label: 'Social Media Marketing', href: '/services/social_media' },
-    { label: 'Buisness Marketing', href: '/services/buisness' },
+    { label: 'Political Marketing', href: '/services/political-marketing/' },
+    { label: 'Influencer Marketing', href: '/services/influencer-marketing/' },
+    { label: 'Business Marketing', href: '/services/business-marketing/' },
 
   ];
 
   // Social links
   const socialLinks = [
-    { label: 'Instagram', href: 'https://instagram.com', icon: 'instagram' },
-    { label: 'LinkedIn', href: 'https://linkedin.com', icon: 'linkedin' },
-    { label: 'Twitter', href: 'https://twitter.com', icon: 'twitter' },
-    { label: 'Dribbble', href: 'https://dribbble.com', icon: 'dribbble' }
+    { label: 'Instagram', href: 'https://www.instagram.com/radhe_studios/', icon: 'instagram' },
+    { label: 'LinkedIn', href: 'https://www.linkedin.com/company/96168620', icon: 'linkedin' },
+    { label: 'YouTube', href: 'https://youtube.com/@radhestudiosindia', icon: 'twitter' },
+    { label: 'WhatsApp Catalogue', href: 'https://wa.me/c/918010608195', icon: 'dribbble' }
   ];
 
   // GSAP animations
@@ -151,7 +151,7 @@ const Footer = () => {
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     placeholder="Enter your email"
-                    className="w-full px-4 sm:px-6 py-3 sm:py-4 bg-white/5 border border-white/20 rounded-lg text-white placeholder-white/40 focus:outline-none focus:border-amber-400/50 focus:bg-white/10 transition-all duration-300 font-light"
+                    className="w-full px-4 sm:px-6 py-3 sm:py-4 bg-white/5 border border-white/20 rounded-lg text-white placeholder-white/70 focus:outline-none focus:border-amber-400/50 focus:bg-white/10 transition-all duration-300 font-light"
                   />
                   <button
                     type="submit"
@@ -182,8 +182,8 @@ const Footer = () => {
                 {navigationLinks.map((link, index) => (
                   <li key={index}>
                     <a
-                      href={link.href}
-                      className="text-sm text-white/70 hover:text-amber-400 transition-colors duration-300 font-light"
+                      href={link.href} aria-label={link.ariaLabel || link.label}
+                      className="inline-flex items-center min-h-[44px] text-sm text-white/70 hover:text-amber-400 transition-colors duration-300 font-light"
                     >
                       {link.label}
                     </a>
@@ -202,7 +202,7 @@ const Footer = () => {
                   <li key={index}>
                     <a
                       href={service.href}
-                      className="text-sm text-white/70 hover:text-amber-400 transition-colors duration-300 font-light"
+                      className="inline-flex items-center min-h-[44px] text-sm text-white/70 hover:text-amber-400 transition-colors duration-300 font-light"
                     >
                       {service.label}
                     </a>
@@ -219,16 +219,16 @@ const Footer = () => {
               <ul className="space-y-2 sm:space-y-3">
                 <li>
                   <a
-                    href="mailto:hello@company.com"
-                    className="text-sm text-white/70 hover:text-amber-400 transition-colors duration-300 font-light"
+                    href="mailto:info@radhestudios.com"
+                    className="inline-flex items-center min-h-[44px] text-sm text-white/70 hover:text-amber-400 transition-colors duration-300 font-light"
                   >
                     Info@Radhestudios.com
                   </a>
                 </li>
                 <li>
                   <a
-                    href="tel:8010608195"
-                    className="text-sm text-white/70 hover:text-amber-400 transition-colors duration-300 font-light"
+                    href="tel:+918010608195"
+                    className="inline-flex items-center min-h-[44px] text-sm text-white/70 hover:text-amber-400 transition-colors duration-300 font-light"
                   >
                     8010608195
                   </a>
@@ -248,24 +248,24 @@ const Footer = () => {
               <ul className="space-y-2 sm:space-y-3">
                 <li>
                   <a
-                    href="#"
-                    className="text-sm text-white/70 hover:text-amber-400 transition-colors duration-300 font-light"
+                    href="/privacy-policy/"
+                    className="inline-flex items-center min-h-[44px] text-sm text-white/70 hover:text-amber-400 transition-colors duration-300 font-light"
                   >
                     Privacy Policy
                   </a>
                 </li>
                 <li>
                   <a
-                    href="#"
-                    className="text-sm text-white/70 hover:text-amber-400 transition-colors duration-300 font-light"
+                    href="/terms/"
+                    className="inline-flex items-center min-h-[44px] text-sm text-white/70 hover:text-amber-400 transition-colors duration-300 font-light"
                   >
                     Terms of Service
                   </a>
                 </li>
                 <li>
                   <a
-                    href="#"
-                    className="text-sm text-white/70 hover:text-amber-400 transition-colors duration-300 font-light"
+                    href="/cookie-policy/"
+                    className="inline-flex items-center min-h-[44px] text-sm text-white/70 hover:text-amber-400 transition-colors duration-300 font-light"
                   >
                     Cookie Policy
                   </a>
@@ -291,7 +291,7 @@ const Footer = () => {
                   />
                 </div>
               </div>
-              <p className="text-xs sm:text-sm text-white/50 font-light">
+              <p className="text-xs sm:text-sm text-white/70 font-light">
                 © 2026 Radhe Studios. All rights reserved.
               </p>
             </div>
@@ -304,8 +304,8 @@ const Footer = () => {
                   href={social.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group relative w-10 h-10 sm:w-12 sm:h-12 rounded-full border border-white/20 hover:border-amber-400/50 flex items-center justify-center text-white/60 hover:text-amber-400 transition-all duration-300"
-                  title={social.label}
+                  className="group relative w-11 h-11 sm:w-12 sm:h-12 min-w-[44px] min-h-[44px] rounded-full border border-white/20 hover:border-amber-400/50 flex items-center justify-center text-white/60 hover:text-amber-400 transition-all duration-300"
+                  title={social.label} aria-label={social.label}
                 >
                   <SocialIcon icon={social.icon} />
                   <div className="absolute inset-0 bg-amber-400/10 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
@@ -320,7 +320,7 @@ const Footer = () => {
 
         {/* Bottom Bar */}
         <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-8 lg:px-12 py-4 sm:py-6">
-          <p className="text-xs sm:text-sm text-white/40 text-center font-light">
+          <p className="text-xs sm:text-sm text-white/70 text-center font-light">
             Crafted with precision and passion. Designed to inspire, built to perform.
           </p>
         </div>

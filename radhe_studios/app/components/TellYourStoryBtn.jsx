@@ -7,7 +7,7 @@ const TellYourStoryBtn = () => {
   const router = useRouter();
 
        const handleNavigate = () => {
-         router.push("/contact");
+         router.push("/contact/");
       };
 
   return (
