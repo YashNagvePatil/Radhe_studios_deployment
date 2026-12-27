@@ -33,9 +33,9 @@ export default function Page() {
         { label: 'Vastu Galaxy' },
       ]}
       stats={[
-        { value: 'vastugalaxy.in', label: 'Live website created by Radhe Studios' },
-        { value: 'Chhatrapati Sambhajinagar', label: 'Client location, Maharashtra' },
-        { value: 'Vastu Consultation', label: 'Services presented clearly for first-time visitors' },
+        { value: 'Live Website', label: 'vastugalaxy.in — created by Radhe Studios' },
+        { value: 'CSN', label: 'Chhatrapati Sambhajinagar, Maharashtra — client location' },
+        { value: 'Consultation', label: 'Vastu services presented clearly for first-time visitors' },
         { value: 'Enquiry-First', label: 'Contact routes kept visible and simple' },
       ]}
       sections={[

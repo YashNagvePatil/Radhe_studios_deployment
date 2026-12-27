@@ -33,7 +33,7 @@ export default function Page() {
         { label: 'Route Pipe Works' },
       ]}
       stats={[
-        { value: 'routepipeworks.com', label: 'Live website created by Radhe Studios' },
+        { value: 'Live Website', label: 'routepipeworks.com — created by Radhe Studios' },
         { value: 'Jalna', label: 'Manufacturing base, Maharashtra' },
         { value: 'MS · SS · AS', label: 'Seamless pipe categories presented on the site' },
         { value: 'B2B Enquiries', label: 'Contact routes built for industrial buyers' },

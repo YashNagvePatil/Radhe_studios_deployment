@@ -38,7 +38,7 @@ export default function Page() {
         {
           heading: 'Political Marketing',
           paragraphs: [
-            'Daily political media for Jalna leaders Kailash Gorantyal (former MLA, verified @kailash__gorantyal_official, 21,898 public followers) and Akshay Gorantyal (Nagar Sevak, Jalna Municipal Corporation; @akshay_gorantyal_official and @akshaygorantyalforjalna, whose bio credits management to @radhe_studios). Reels from daily visits, Marathi captions and content planning, with 268,697 plays sampled across 17 public reels. Read the full political case study for the challenge, approach and deliverables.',
+            'Daily political media for Jalna leaders Kailash Gorantyal (former MLA, verified @kailash__gorantyal_official, 21,898 public followers) and Akshay Gorantyal (Nagar Sevak, Jalna Municipal Corporation; @akshay_gorantyal_official and @akshaygorantyalforjalna, whose bio credits management to @radhe_studios). Reels from daily visits, Marathi captions and content planning, with 268,697 plays sampled across 17 public reels. Read the full political case study, or the separate Kailash Gorantyal and Akshay Gorantyal case study pages, for the challenge, approach and deliverables.',
           ],
           bullets: ['Political media management', 'Daily visit reels', 'Marathi captions and content planning'],
         },
@@ -98,6 +98,8 @@ export default function Page() {
       ]}
       links={[
         { label: 'Political Case Studies, Jalna', href: '/work/political-case-studies-jalna/' },
+        { label: 'Kailash Gorantyal Case Study', href: '/work/kailash-gorantyal/' },
+        { label: 'Akshay Gorantyal Case Study', href: '/work/akshay-gorantyal/' },
         { label: 'Vastu Galaxy Website', href: '/work/vastu-galaxy/' },
         { label: 'Route Pipe Works Website', href: '/work/route-pipe-works/' },
         { label: 'Vandana Readymade', href: '/work/vandana-readymade/' },

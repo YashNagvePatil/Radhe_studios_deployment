@@ -109,6 +109,8 @@ export default function Page() {
         { label: 'View Instagram Portfolio — @akshaygorantyalforjalna', href: 'https://www.instagram.com/akshaygorantyalforjalna', description: 'Akshay Gorantyal for Jalna — bio credits management to @radhe_studios.' },
       ]}
       links={[
+        { label: 'Kailash Gorantyal Case Study', href: '/work/kailash-gorantyal/' },
+        { label: 'Akshay Gorantyal Case Study', href: '/work/akshay-gorantyal/' },
         { label: 'Political Marketing Service', href: '/services/political-marketing/' },
         { label: 'Content Creation', href: '/services/content-creation/' },
         { label: 'Social Media Marketing', href: '/services/social-media-marketing/' },
