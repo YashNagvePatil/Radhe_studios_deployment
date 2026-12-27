@@ -8,8 +8,8 @@ const HeroSection = () => {
       {/* Mobile Screen: Image using Next.js Image component */}
       <div className="block md:hidden h-full w-full relative">
         <Image
-          src="/walls-io-UKIaveFEIt0-unsplash.jpg"
-          alt="Radhe Studios Hero"
+          src="/radhe-hero-team.webp"
+          alt="Radhe Studios team creating political, business and influencer marketing content"
           fill
           priority
           sizes="100vw"
